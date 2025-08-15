@@ -1,0 +1,70 @@
+.place-order-form {
+  background-color: #eef6ff;
+  border: 1px solid #b3d1f0;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 8px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.place-order-form h2 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #333;
+  text-align: center;
+}
+
+.place-order-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #444;
+  text-align: left; /* ✅ ensures label is left-aligned */
+}
+
+.place-order-form input,
+.place-order-form select {
+  display: block;
+  width: 100%;
+  margin-bottom: 0; /* ✅ margin already handled by parent */
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.place-order-form input[readonly] {
+  background-color: #f2f2f2;
+  color: #666;
+}
+
+.place-order-form button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.place-order-form button:hover {
+  background-color: #0056b3;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 12px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* ✅ left-aligns children (including label) */
+}

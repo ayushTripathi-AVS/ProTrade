@@ -1,0 +1,14 @@
+.market-overview {
+  display: block;
+}
+
+.index-change.change-positive { color: #16a34a; }
+.index-change.change-negative { color: #dc2626; }
+.index-change.change-neutral { color: #6b7280; }
+
+.header-icon.positive { color: #16a34a; }
+.header-icon.negative { color: #dc2626; }
+
+.loading { color: #6b7280; }
+
+

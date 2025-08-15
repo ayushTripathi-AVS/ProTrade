@@ -1,0 +1,113 @@
+.add-stock-form {
+  background-color: #eef6ff;
+  border: 1px solid #b3d1f0;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.add-stock-form h2 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #333;
+  text-align: center;
+}
+
+.form-description {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Style for each form field group */
+.add-stock-form .form-group {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+/* Label on top, left-aligned */
+.add-stock-form label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #444;
+  text-align: left;
+}
+
+/* Input styling */
+.add-stock-form input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.add-stock-form input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.add-stock-form input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.search-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search-result-item {
+  padding: 10px 12px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s ease;
+}
+
+.search-result-item:hover {
+  background-color: #f8f9fa;
+}
+
+.search-result-item:last-child {
+  border-bottom: none;
+}
+
+/* Button styling */
+.add-stock-form button {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+.add-stock-form button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.add-stock-form button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}

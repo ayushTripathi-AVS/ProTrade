@@ -1,0 +1,31 @@
+.trading {
+  display: block;
+}
+
+.order-form .form-group {
+  margin-bottom: 12px;
+}
+
+.order-type-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.order-type-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.order-type-btn.buy { background: #ecfdf5; color: #065f46; }
+.order-type-btn.sell { background: #fef2f2; color: #991b1b; }
+
+.orders-list .order-item {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px 0;
+}
+
+.order-type-badge.buy { color: #16a34a; }
+.order-type-badge.sell { color: #dc2626; }
+
+

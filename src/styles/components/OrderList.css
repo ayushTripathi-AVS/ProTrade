@@ -1,0 +1,88 @@
+/* src/styles/OrderList.css */
+
+.order-list {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .order-list h2 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    color: #333;
+    text-align: center;
+  }
+  
+  .search-bar input[type="text"] {
+    padding: 10px 12px;
+    width: 240px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    outline: none;
+  }
+  
+  .search-bar input[type="text"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+  }
+  
+  .order-list table {
+    width: 100%;
+    border-collapse: collapse;
+    flex-grow: 1;
+  }
+  
+  .order-list th,
+  .order-list td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    font-size: 1rem;
+  }
+  
+  .order-list th {
+    background-color: #f1f1f1;
+    font-weight: 600;
+  }
+  
+  .order-list tr:nth-child(even) {
+    background-color: #fdfdfd;
+  }
+  
+  .order-list tr:hover {
+    background-color: #f5f5f5;
+  }
+  
+  .pagination {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .pagination button {
+    background-color: #007bff;
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  
+  .pagination button:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+  }
+  
+  .pagination span {
+    font-weight: 500;
+  }
+  
